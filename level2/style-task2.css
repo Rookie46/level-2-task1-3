@@ -1,0 +1,42 @@
+/* External CSS */
+
+/* Paragraf alasan menjadi programmer */
+.alasan {
+    font-family: sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Paragraf alamat */
+.alamat {
+    background-color: yellow;
+}
+
+/* Gambar */
+img {
+    width: 200px;
+    height: 200px;
+}
+
+/* Flexbox */
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    img {
+        width: 200px;
+        height: auto;
+    }
+}
